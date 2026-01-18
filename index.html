@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>jquery4</title>
+  </head>
+
+  <body>
+    <h1>Guess a query</h1>
+
+    <search>
+      <form novalidate aria-labelledby="form-headline" role="form">
+        <h2 id="form-headline" class="mb-normal">Query search form</h2>
+
+        <div class="mb-normal">
+          <label for="query">Query</label>
+          <input
+            id="query"
+            name="query"
+            type="text"
+            placeholder="xQuery"
+            aria-required="true"
+            aria-invalid="false"
+            aria-describedby="query-error"
+            role="input"
+            required
+          />
+          <p id="error" role="alert" hidden class="mb-normal">
+            Field must not be empty
+          </p>
+        </div>
+
+        <button type="submit" role="button" class="mb-normal">Search</button>
+
+        <section id="form-feedback">
+          <h2 id="form-headline" class="mb-normal">Feedback</h2>
+          <p role="status" aria-atomic="true" data-valid="true" hidden>
+            Your guess <output for="query"></output> was correct.
+          </p>
+          <p role="status" aria-atomic="true" data-valid="false" hidden>
+            Your guess <output for="query"></output> was incorrect.
+          </p>
+        </section>
+      </form>
+    </search>
+    <script type="module" src="/src/index.ts"></script>
+  </body>
+</html>
